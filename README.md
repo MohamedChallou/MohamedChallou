@@ -20,6 +20,14 @@ Vergleich von logistischer Regression, Feedforward-Netz und LSTM mit Attention a
 
 <a href="https://github.com/MohamedChallou/imdb-sentiment-data-efficiency"><img src="https://raw.githubusercontent.com/MohamedChallou/imdb-sentiment-data-efficiency/main/results/learning_curves.png" alt="Lernkurven der drei Modelle" width="560"></a>
 
+### [Machine Learning von Grund auf](https://github.com/MohamedChallou/ml-from-scratch)
+
+Random Forest, Support Vector Machine, logistische Regression mit Kernel und neuronale Netze, nur mit NumPy umgesetzt und gegen scikit-learn und numerische Gradienten getestet.
+
+- **Ergebnis:** Der Random Forest liegt auf handgeschriebenen Ziffern mit 96,97 % gleichauf mit scikit-learn (96,89 %). Auf Radardaten hebt ein RBF-Kernel die Genauigkeit der logistischen Regression von 87,3 % auf 95,2 %.
+- **Technik:** Python, NumPy, pytest, GitHub Actions; scikit-learn nur für Daten und Vergleichswerte
+- **Entstehung:** Übungen aus dem Master, mit Claude Code zu einem Python-Paket mit Tests und Experimenten neu geschrieben
+
 ### [ThesisMatch](https://github.com/MohamedChallou/Thesis_Match)
 
 Webanwendung, die Studierende anhand von Kursen und Interessen mit passenden Themen und Betreuenden für die Abschlussarbeit zusammenbringt. Teamprojekt im Wintersemester 2025/26.

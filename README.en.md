@@ -20,6 +20,14 @@ A comparison of logistic regression, a feedforward network and an LSTM with atte
 
 <a href="https://github.com/MohamedChallou/imdb-sentiment-data-efficiency"><img src="https://raw.githubusercontent.com/MohamedChallou/imdb-sentiment-data-efficiency/main/results/learning_curves.png" alt="Learning curves of the three models" width="560"></a>
 
+### [Machine learning from scratch](https://github.com/MohamedChallou/ml-from-scratch)
+
+Random forest, support vector machine, kernel logistic regression and neural networks, implemented with NumPy only and tested against scikit-learn and numerical gradients.
+
+- **Result:** On handwritten digits, the random forest is level with scikit-learn at 96.97 % against 96.89 %. On radar data, an RBF kernel lifts the accuracy of logistic regression from 87.3 % to 95.2 %.
+- **Technology:** Python, NumPy, pytest, GitHub Actions; scikit-learn only for data and reference results
+- **Background:** exercises from my master's programme, rewritten with Claude Code as a Python package with tests and experiments
+
 ### [ThesisMatch](https://github.com/MohamedChallou/Thesis_Match)
 
 A web application that matches students with suitable thesis topics and supervisors based on their courses and interests. Team project, winter semester 2025/26.
