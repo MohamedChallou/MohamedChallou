@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hallo, ich bin Mohamed Challou
 
-<!--
-**MohamedChallou/MohamedChallou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Deutsch** | [English](https://github.com/MohamedChallou/MohamedChallou/blob/main/README.en.md)
 
-Here are some ideas to get you started:
+Ich studiere im Master AI & Data Science an der Heinrich-Heine-Universität Düsseldorf und habe dort meinen Bachelor in Informatik gemacht. Bei OTTO FUCHS habe ich im Rahmen meiner Bachelorarbeit GenAI-Agenten konzipiert und als Prototypen entwickelt.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Ich suche** eine Stelle als Werkstudent, Junior oder Trainee im Raum Düsseldorf, entweder in Machine Learning und Data Science oder in der Softwareentwicklung mit Schwerpunkt Backend oder Fullstack.
+
+Kontakt: [LinkedIn](https://www.linkedin.com/in/mohamed-challou)
+
+## Projekte
+
+### [Wie viele Daten braucht ein Sentiment-Modell?](https://github.com/MohamedChallou/imdb-sentiment-data-efficiency)
+
+Vergleich von logistischer Regression, Feedforward-Netz und LSTM mit Attention auf 50.000 IMDB-Filmkritiken, mit sieben Trainingsmengen und fünf Wiederholungen je Modell.
+
+- **Ergebnis:** Bis zur Hälfte der Trainingsdaten liegt das einfache Feedforward-Netz vor dem LSTM. Erst mit allen Daten gewinnt das LSTM mit 89,99 % gegen 88,63 % Genauigkeit, braucht pro Epoche aber etwa 95-mal so lange.
+- **Technik:** Python, PyTorch, scikit-learn, GitHub Actions
+- **Entstehung:** Kursprojekt, nach Kursende mit Claude Code zu einem reproduzierbaren Python-Paket mit Tests ausgebaut
+
+<a href="https://github.com/MohamedChallou/imdb-sentiment-data-efficiency"><img src="https://raw.githubusercontent.com/MohamedChallou/imdb-sentiment-data-efficiency/main/results/learning_curves.png" alt="Lernkurven der drei Modelle" width="560"></a>
+
+### [ThesisMatch](https://github.com/MohamedChallou/Thesis_Match)
+
+Webanwendung, die Studierende anhand von Kursen und Interessen mit passenden Themen und Betreuenden für die Abschlussarbeit zusammenbringt. Teamprojekt im Wintersemester 2025/26.
+
+- **Mein Anteil:** Datenbankanbindung, Trennung von Domäne und Persistenz (Onion-Architektur), Application Services, ArchUnit-Test und HTML-Seiten mit Thymeleaf
+- **Technik:** Java 21, Spring Boot, Spring Data JDBC, PostgreSQL, Flyway, Thymeleaf, Docker Compose, GitHub Actions
+- **Entstehung:** im Team testgetrieben entwickelt, nach Kursende mit Claude Code überarbeitet
+
+## Kenntnisse
+
+| Bereich | Technologien |
+|---|---|
+| Programmierung | Python, Java, SQL, C |
+| Machine Learning und Data Science | PyTorch, scikit-learn, pandas, NumPy, PySpark |
+| Generative KI | Microsoft Fabric, Azure AI Foundry, Copilot Studio, Databricks |
+| Backend | Spring Boot, Spring Data JDBC, PostgreSQL, Flyway, Thymeleaf |
+| Werkzeuge | Git, Docker, JUnit, ArchUnit, Claude Code |
+
+## Auszeichnung und Zertifikat
+
+- Stipendium der Deloitte-Stiftung (2025)
+- SAP Certified – Joule Studio Developer (2026)
