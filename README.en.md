@@ -26,7 +26,7 @@ Random forest, support vector machine, kernel logistic regression and neural net
 
 - **Result:** On handwritten digits, the random forest is level with scikit-learn at 96.97 % against 96.89 %. On radar data, an RBF kernel lifts the accuracy of logistic regression from 87.3 % to 95.2 %.
 - **Technology:** Python, NumPy, pytest, GitHub Actions; scikit-learn only for data and reference results
-- **Background:** exercises from my master's programme, rewritten with Claude Code as a Python package with tests and experiments
+- **Background:** based on exercises from my master's programme, rewritten and extended with Claude Code as a Python package with tests and experiments
 
 ### [ThesisMatch](https://github.com/MohamedChallou/Thesis_Match)
 

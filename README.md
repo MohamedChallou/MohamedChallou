@@ -26,7 +26,7 @@ Random Forest, Support Vector Machine, logistische Regression mit Kernel und neu
 
 - **Ergebnis:** Der Random Forest liegt auf handgeschriebenen Ziffern mit 96,97 % gleichauf mit scikit-learn (96,89 %). Auf Radardaten hebt ein RBF-Kernel die Genauigkeit der logistischen Regression von 87,3 % auf 95,2 %.
 - **Technik:** Python, NumPy, pytest, GitHub Actions; scikit-learn nur für Daten und Vergleichswerte
-- **Entstehung:** Übungen aus dem Master, mit Claude Code zu einem Python-Paket mit Tests und Experimenten neu geschrieben
+- **Entstehung:** auf Grundlage von Übungen aus dem Master mit Claude Code als Python-Paket mit Tests und Experimenten neu geschrieben und erweitert
 
 ### [ThesisMatch](https://github.com/MohamedChallou/Thesis_Match)
 
