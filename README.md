@@ -28,6 +28,14 @@ Random Forest, Support Vector Machine, logistische Regression mit Kernel und neu
 - **Technik:** Python, NumPy, pytest, GitHub Actions; scikit-learn nur für Daten und Vergleichswerte
 - **Entstehung:** auf Grundlage von Übungen aus dem Master mit Claude Code als Python-Paket mit Tests und Experimenten neu geschrieben und erweitert
 
+### [Weinqualität: seltene Klassen erkennen](https://github.com/MohamedChallou/wine-quality-imbalanced)
+
+Softmax-Regression mit NumPy, die unter 4.898 Weißweinen die wenigen besonders schlechten und besonders guten finden soll.
+
+- **Ergebnis:** Ein angepasster Schwellenwert hebt den Makro-F1 auf den Testdaten von 0,34 auf 0,49, die Accuracy sinkt dafür von 92,7 % auf 89,2 %.
+- **Technik:** Python, NumPy, pandas, Matplotlib, Jupyter
+- **Entstehung:** meine Lösung einer Übung aus dem Master, mit Claude Code für GitHub aufbereitet
+
 ### [ThesisMatch](https://github.com/MohamedChallou/Thesis_Match)
 
 Webanwendung, die Studierende anhand von Kursen und Interessen mit passenden Themen und Betreuenden für die Abschlussarbeit zusammenbringt. Teamprojekt im Wintersemester 2025/26.

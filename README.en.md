@@ -28,6 +28,14 @@ Random forest, support vector machine, kernel logistic regression and neural net
 - **Technology:** Python, NumPy, pytest, GitHub Actions; scikit-learn only for data and reference results
 - **Background:** based on exercises from my master's programme, rewritten and extended with Claude Code as a Python package with tests and experiments
 
+### [Wine quality: finding the rare classes](https://github.com/MohamedChallou/wine-quality-imbalanced)
+
+A softmax regression with NumPy that aims to find the few particularly bad and particularly good wines among 4,898 white wines.
+
+- **Result:** An adjusted threshold raises macro F1 on the test data from 0.34 to 0.49, while accuracy drops from 92.7 % to 89.2 %.
+- **Technology:** Python, NumPy, pandas, Matplotlib, Jupyter
+- **Background:** my solution to an exercise from my master's programme, prepared for GitHub with Claude Code
+
 ### [ThesisMatch](https://github.com/MohamedChallou/Thesis_Match)
 
 A web application that matches students with suitable thesis topics and supervisors based on their courses and interests. Team project, winter semester 2025/26.
