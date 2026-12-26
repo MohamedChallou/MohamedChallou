@@ -40,7 +40,7 @@ Softmax-Regression mit NumPy, die unter 4.898 Weißweinen die wenigen besonders 
 
 Webanwendung, die Studierende anhand von Kursen und Interessen mit passenden Themen und Betreuenden für die Abschlussarbeit zusammenbringt. Teamprojekt im Wintersemester 2025/26.
 
-- **Mein Anteil:** Datenbankanbindung, Trennung von Domäne und Persistenz (Onion-Architektur), Application Services, ArchUnit-Test und HTML-Seiten mit Thymeleaf
+- **Mein Anteil:** Datenbankanbindung, Trennung von Domäne und Persistenz (Onion-Architektur), Application Services, ArchUnit-Test und erste Fassungen mehrerer HTML-Seiten mit Thymeleaf
 - **Technik:** Java 21, Spring Boot, Spring Data JDBC, PostgreSQL, Flyway, Thymeleaf, Docker Compose, GitHub Actions
 - **Entstehung:** im Team testgetrieben entwickelt, nach Kursende mit Claude Code überarbeitet
 

@@ -40,7 +40,7 @@ A softmax regression with NumPy that aims to find the few particularly bad and p
 
 A web application that matches students with suitable thesis topics and supervisors based on their courses and interests. Team project, winter semester 2025/26.
 
-- **My contribution:** database access, separation of domain and persistence (onion architecture), application services, the ArchUnit test and HTML pages with Thymeleaf
+- **My contribution:** database access, separation of domain and persistence (onion architecture), application services, the ArchUnit test and first versions of several HTML pages with Thymeleaf
 - **Technology:** Java 21, Spring Boot, Spring Data JDBC, PostgreSQL, Flyway, Thymeleaf, Docker Compose, GitHub Actions
 - **Background:** developed test-driven in a team, revised after the course with Claude Code
 
